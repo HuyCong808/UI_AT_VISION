@@ -1,0 +1,27 @@
+[
+  {
+    "ImagePath": "C:\\Users\\CongTest\\Downloads\\png-transparent-disk-circle-graphy-point-diameter-circulo-photography-sphere-geometric-shape.png",
+    "Rois": [
+      {
+        "X": 534,
+        "Y": 138,
+        "Width": 128,
+        "Height": 131,
+        "IsHidden": false,
+        "Mode": "HSV",
+        "Algorithm": 0,
+        "Lower": {
+          "H": 161,
+          "S": 221,
+          "V": 188
+        },
+        "Upper": {
+          "H": 167,
+          "S": 244,
+          "V": 247
+        }
+      }
+    ],
+    "IsHidden": false
+  }
+]
